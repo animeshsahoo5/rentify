@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light theme with strong contrast */
+body {
+  background:
+    radial-gradient(1000px circle at 0% 0%, rgba(99,102,241,0.08), transparent 35%),
+    radial-gradient(1000px circle at 100% 0%, rgba(236,72,153,0.08), transparent 35%),
+    #F8FAFC;
+  color: #0f172a; /* slate-900 */
+}
+
+.card {
+  @apply bg-white rounded-2xl p-6 shadow-card border border-slate-200;
+}
+
+.heading { @apply font-semibold text-slate-900; }
+.subtle { @apply text-slate-600; }
+
+.btn-primary {
+  @apply px-4 py-2 rounded-xl font-semibold text-white transition;
+  background: linear-gradient(135deg, #6366F1, #EC4899);
+}
+.btn-primary:hover { filter: brightness(1.05); }
+
+.input {
+  @apply w-full rounded-xl bg-white border border-slate-300 text-slate-900 px-4 py-2 outline-none focus:ring-2 focus:ring-brand-400;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold bg-brand-100 text-brand-700 border border-brand-200;
+}
+
+/* Sidebar */
+.sidebar {
+  @apply sticky top-0 h-screen w-64 p-4 flex flex-col gap-4 rounded-2xl border border-slate-200 shadow-card;
+  background: linear-gradient(180deg, #4338CA, #3730A3);
+  color: white;
+}
+.sidebar a { @apply text-white/90; }
+.sidebar a:hover { @apply text-white; }
+.sidebar .active { @apply bg-white/10 text-white border border-white/20; }
+.sidebar .profile { @apply flex items-center gap-3 p-3 rounded-xl bg-white/10; }
+
+.nav-item {
+  @apply flex items-center gap-3 px-4 py-2 rounded-xl text-sm font-medium transition-colors;
+  border: 1px solid transparent;
+}
+.nav-item:hover { @apply bg-white/10; }
